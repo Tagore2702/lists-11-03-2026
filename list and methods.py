@@ -67,13 +67,6 @@ b="HI"
 b.lower()
 'hi'
 c="python"
-c.captalize()
-Traceback (most recent call last):
-  File "<pyshell#44>", line 1, in <module>
-    c.captalize()
-AttributeError: 'str' object has no attribute 'captalize'. Did you mean: 'capitalize'?
-c.capitalize()
-'Python'
 d="python course"
 d.title()
 'Python Course'
@@ -87,11 +80,6 @@ True
 a.isupper()
 False
 a.startwith("c")
-Traceback (most recent call last):
-  File "<pyshell#54>", line 1, in <module>
-    a.startwith("c")
-AttributeError: 'str' object has no attribute 'startwith'. Did you mean: 'startswith'?
-a.startswith("c")
 True
 a.endswith("e")
 True
@@ -102,13 +90,6 @@ b.isdigit()
 False
 c=4567
 d="1234567"
-d.disdigit()
-Traceback (most recent call last):
-  File "<pyshell#62>", line 1, in <module>
-    d.disdigit()
-AttributeError: 'str' object has no attribute 'disdigit'. Did you mean: 'isdigit'?
-d.isdigit
-<built-in method isdigit of str object at 0x000001CD1C0A4D80>
 d.isdigit()
 True
 d.isalnum()
@@ -157,12 +138,6 @@ print(fname.title()+" "+lname.title())
 Mani Y
 print((fname+" "+lname)).title()
 mani y
-Traceback (most recent call last):
-  File "<pyshell#94>", line 1, in <module>
-    print((fname+" "+lname)).title()
-AttributeError: 'NoneType' object has no attribute 'title'
-AttributeError: 'NoneType' object has no attribute 'title'
-SyntaxError: invalid syntax
 a=3
 b=6
 print(a+b)
@@ -275,3 +250,4 @@ a
 >>> b="mango"
 >>> len(b)
 5
+
